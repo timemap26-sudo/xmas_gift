@@ -1,0 +1,10 @@
+{
+  "name": "聖誕拆禮物",
+  "short_name": "拆禮物",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#8c2136",
+  "theme_color": "#8c2136",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}

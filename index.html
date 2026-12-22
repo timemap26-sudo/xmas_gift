@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>聖誕拆禮物</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="聖誕樹下有 24 種禮物等你親手拆開，每一個都能玩。">
+<meta property="og:title" content="聖誕拆禮物">
+<meta property="og:description" content="聖誕樹下有 24 種禮物等你親手拆開，每一個都能玩。">
+<meta property="og:image" content="https://timemap26-sudo.github.io/xmas_gift/icon.png">
+<meta name="theme-color" content="#8c2136">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg id="defs" width="0" height="0" aria-hidden="true"></svg>
+
+<main id="room">
+  <div id="scene" aria-hidden="true">
+    <div id="window"></div>
+    <div id="hearth"></div>
+    <div id="floor"></div>
+    <div id="tree"></div>
+  </div>
+  <header>
+    <div>
+      <h1>聖誕拆禮物</h1>
+      <p id="days"></p>
+    </div>
+    <nav>
+      <button id="openShelf" class="pill">禮物櫃 <b id="count">0/24</b></button>
+      <button id="mute" class="pill round" aria-label="聲音" aria-pressed="true"></button>
+    </nav>
+  </header>
+  <div id="bottom">
+    <div id="pile"></div>
+    <p id="hint" aria-live="polite"></p>
+    <button id="more" class="cta" hidden>再搬一批禮物來</button>
+  </div>
+  <canvas class="fx"></canvas>
+</main>
+
+<dialog id="stage" aria-label="拆禮物">
+  <div id="rays" aria-hidden="true"></div>
+  <button id="closeStage" class="pill round" aria-label="回到聖誕樹"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="act">
+    <button id="wrap"></button>
+    <button id="toy" hidden></button>
+  </div>
+  <div id="words" aria-live="polite">
+    <h2 id="name"></h2>
+    <p id="line"></p>
+  </div>
+  <button id="keep" class="cta">放回樹下</button>
+  <canvas class="fx"></canvas>
+</dialog>
+
+<dialog id="shelf" aria-labelledby="shelfTitle">
+  <div class="shelfHead">
+    <h2 id="shelfTitle">禮物櫃</h2>
+    <button id="closeShelf" class="pill round" aria-label="關閉禮物櫃"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p id="shelfNote"></p>
+  <div id="slots"></div>
+  <button id="reset" class="text">把禮物全部包回去，重新開始</button>
+</dialog>
+
+<script src="sound.js"></script>
+<script src="gifts.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
